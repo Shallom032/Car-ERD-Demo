@@ -1,0 +1,7 @@
+SELECT TOP (1000) [Customer_id]
+      ,[First_Name]
+      ,[Last_Name]
+      ,[Email]
+      ,[Phone_Number]
+      ,[Address]
+  FROM [CarRentalDB].[dbo].[Customer]
